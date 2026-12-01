@@ -213,7 +213,7 @@
           "sub": "pelo Overview",
           "texto": [
             "Peça a tarefa em palavras. O Claude abre uma thread (uma frente de trabalho) para cada parte e mostra no Overview (visão geral), o painel ao lado. Um ponto aparece quando uma thread espera por você.",
-            "Coordenar muitas threads é assunto do curso <a href=\"https://inematds.github.io/claude-gestor-de-agentes-v72/\">Claude como gestor de agentes</a>."
+            "Coordenar muitas threads é assunto do curso <a href=\"https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/\">Claude como gestor de agentes</a>."
           ]
         },
         {
@@ -384,7 +384,7 @@
         },
         {
           "t": "Curso: Claude como gestor de agentes",
-          "href": "https://inematds.github.io/claude-gestor-de-agentes-v72/",
+          "href": "https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/",
           "icone": "robo"
         }
       ]

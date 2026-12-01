@@ -1,21 +1,21 @@
 {
   "id": "claude-code-2-na-pratica-v72",
   "lang": "en",
-  "url": "https://inematds.github.io/claude-code-2-na-pratica-v72/en/",
+  "url": "https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/en/",
   "nome": "Claude Code 2.0 in Practice",
   "sub": "13 new features for everyday use, no coding required",
   "volta": {
-    "t": "INEMA.CLUB",
-    "href": "https://inema.club/"
+    "t": "ARCKHÉ",
+    "href": "https://linnoff88-dev.github.io/arckhe-ai/"
   },
   "lado_card": {
     "rot": "Reference guide",
     "t": "All 13 new features on one page",
     "texto": "Each feature includes what it is, how to turn it on, what to avoid, and a ready-to-copy prompt.",
     "link": "Open the guide",
-    "href": "https://inematds.github.io/claude-code-2/guia/en/"
+    "href": "https://linnoff88-dev.github.io/arckhe-claude-code-2/guia/en/"
   },
-  "rodape": "INEMA.CLUB · open and free content · INEMA Learning v7.2 format · <a href=\"https://inema.club/\">inema.club</a> · <a href=\"https://inematds.github.io/claude-code-2/guia/en/\">Guide to the 13 new features</a> · <a href=\"https://www.inema.club/aprender-inteligencia-artificial/\">Guide: how to learn artificial intelligence</a>",
+  "rodape": "ARCKHÉ · open and free content · INEMA Learning v7.2 format · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">inema.club</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-claude-code-2/guia/en/\">Guide to the 13 new features</a> · <a href=\"https://www.inema.club/aprender-inteligencia-artificial/\">Guide: how to learn artificial intelligence</a>",
   "videos": {},
   "inicio": {
     "kicker": "Course · 7 lessons · Claude Code updates in practice",
@@ -24,7 +24,7 @@
     "cta": "Start with lesson 1",
     "cta2": {
       "t": "Open the guide to all 13 new features",
-      "href": "https://inematds.github.io/claude-code-2/guia/en/"
+      "href": "https://linnoff88-dev.github.io/arckhe-claude-code-2/guia/en/"
     },
     "capa_alt": "A desk at night: a laptop with two windows side by side and a phone next to it showing a plan to approve.",
     "numeros": [

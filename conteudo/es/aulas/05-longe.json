@@ -213,7 +213,7 @@
           "sub": "desde Overview",
           "texto": [
             "Pide la tarea con palabras. Claude abre un hilo (un frente de trabajo) para cada parte y lo muestra en Overview (vista general), el panel de al lado. Aparece un punto cuando un hilo espera por ti.",
-            "Coordinar muchos hilos es tema del curso <a href=\"https://inematds.github.io/claude-gestor-de-agentes-v72/es/\">Claude como gestor de agentes</a>."
+            "Coordinar muchos hilos es tema del curso <a href=\"https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/es/\">Claude como gestor de agentes</a>."
           ]
         },
         {
@@ -384,7 +384,7 @@
         },
         {
           "t": "Curso: Claude como gestor de agentes",
-          "href": "https://inematds.github.io/claude-gestor-de-agentes-v72/es/",
+          "href": "https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/es/",
           "icone": "robo"
         }
       ]

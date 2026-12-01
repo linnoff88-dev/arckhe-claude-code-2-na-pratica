@@ -149,7 +149,7 @@
      ],
      "exemplo": {
       "rot": "Para ir más lejos",
-      "texto": "Coordinar varias sesiones al mismo tiempo es otro tema: mira el curso <a href=\"https://inematds.github.io/claude-gestor-de-agentes-v72/es/\">Claude como gestor de agentes</a>."
+      "texto": "Coordinar varias sesiones al mismo tiempo es otro tema: mira el curso <a href=\"https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/es/\">Claude como gestor de agentes</a>."
      }
     }
    ]
@@ -433,12 +433,12 @@
     },
     {
      "t": "Curso Claude como gestor de agentes (varias sesiones, equipos y costos)",
-     "href": "https://inematds.github.io/claude-gestor-de-agentes-v72/es/",
+     "href": "https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/es/",
      "icone": "robo"
     },
     {
      "t": "Guía de las 13 novedades de Claude Code",
-     "href": "https://inematds.github.io/claude-code-2/guia/",
+     "href": "https://linnoff88-dev.github.io/arckhe-claude-code-2/guia/",
      "icone": "arquivo"
     }
    ]

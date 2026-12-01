@@ -213,7 +213,7 @@
           "sub": "in Overview",
           "texto": [
             "Describe the task in your own words. Claude opens a thread (a workstream) for each part and shows them in Overview, the side panel that tracks every thread. A dot appears when a thread is waiting for you.",
-            "Coordinating many threads is covered in the course <a href=\"https://inematds.github.io/claude-gestor-de-agentes-v72/en/\">Claude as an agent manager</a>."
+            "Coordinating many threads is covered in the course <a href=\"https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/en/\">Claude as an agent manager</a>."
           ]
         },
         {
@@ -384,7 +384,7 @@
         },
         {
           "t": "Course: Claude as an agent manager",
-          "href": "https://inematds.github.io/claude-gestor-de-agentes-v72/en/",
+          "href": "https://linnoff88-dev.github.io/arckhe-claude-gestor-de-agentes-v72/en/",
           "icone": "robo"
         }
       ]
