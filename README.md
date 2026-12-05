@@ -28,15 +28,15 @@ Legenda: ðŸ§  sessÃ£o com o Nei Â· âš™ï¸ script/timer Â· ðŸ�
 6. ðŸ¤– Revisor independente (agente novo, persona do pÃºblico) â†’ corrigir â†’ revisar de novo; notas em `~/projetos/wifi/scripts/revisor-nota.py`.
 7. âš™ï¸ EN/ES: `python3 ~/.claude/skills/formato-curso-v72/scripts/traduzir.py . en es` (tradutor central) â†’ `gerar.py --lang en|es` â†’ `validar.py --lang en|es` â†’ conferir rÃ³tulos dos conferidores.
 8. âš™ï¸ Publicar: commit (autor linnoff88-dev) + `gh repo create linnoff88-dev/claude-code-2-na-pratica-v72 --public --source . --push` + GitHub Pages da raiz.
-9. ðŸ§  VÃ­deos (explicavideo 16:9 + 9:16 e rtex 9:16) â†’ lives4, INEMA.CCODE, metritds; portal inema.club (skill `atualiza-portal`).
+9. ðŸ§  VÃ­deos (explicavideo 16:9 + 9:16 e rtex 9:16) â†’ lives4, ARCKHÉ.CCODE, metritds; portal arckhé.club (skill `atualiza-portal`).
 
 ConteÃºdo aberto e gratuito Â· [ARCKHÉ](https://linnoff88-dev.github.io/arckhe-ai/)
 
 ## Mais no ARCKHÉ
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/389-claude-code-2-0-na-pratica-as-novidades-do-claude-code-para-quem-nao-programa/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica/)
+- [Guia: como aprender inteligÃªncia artificial](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica/)
 
 ---
 

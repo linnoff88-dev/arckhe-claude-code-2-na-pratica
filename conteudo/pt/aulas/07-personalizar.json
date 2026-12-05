@@ -194,7 +194,7 @@
     {
       "tipo": "passos",
       "titulo": "Mods: conferir antes de instalar (opcional, mais técnico)",
-      "sub": "Pode pular se você só quer usar o app como está. Exemplos prontos: 18 mods em português, testados, no repositório linnoff88-dev/inema-mods no GitHub. GitHub é um site onde as pessoas guardam e compartilham código; repositório é a pasta de um projeto lá dentro.",
+      "sub": "Pode pular se você só quer usar o app como está. Exemplos prontos: 18 mods em português, testados, no repositório linnoff88-dev/arckhe-mods no GitHub. GitHub é um site onde as pessoas guardam e compartilham código; repositório é a pasta de um projeto lá dentro.",
       "passos": [
         {
           "titulo": "Atualize",
@@ -242,7 +242,7 @@
         {
           "rot": "Conferência antes de instalar",
           "icone": "escudo",
-          "conteudo": "Quero conferir um mod antes de instalar: <link do mod no GitHub>\nExemplos de mods: https://github.com/linnoff88-dev/arckhe-inema-mods\nBaixe numa pasta separada e rode claude plugin validate nela.\nMe explique em até 5 linhas, sem termos técnicos:\n- em que momentos ele age (hooks)\n- se lê meus arquivos, roda comandos ou usa a internet\n- como desligar depois\nNão instale nada até eu responder SIM."
+          "conteudo": "Quero conferir um mod antes de instalar: <link do mod no GitHub>\nExemplos de mods: https://github.com/linnoff88-dev/arckhe-arckhe-mods\nBaixe numa pasta separada e rode claude plugin validate nela.\nMe explique em até 5 linhas, sem termos técnicos:\n- em que momentos ele age (hooks)\n- se lê meus arquivos, roda comandos ou usa a internet\n- como desligar depois\nNão instale nada até eu responder SIM."
         },
         {
           "rot": "Se algo der errado · peça ao Claude",
@@ -350,7 +350,7 @@
           "id": "e2",
           "titulo": "E2 · Um mod conferido (opcional)",
           "min": "15 min",
-          "texto": "Escolha um mod do linnoff88-dev/inema-mods e cole o prompt da Carla com o link dele. Leia o resumo antes de responder.",
+          "texto": "Escolha um mod do linnoff88-dev/arckhe-mods e cole o prompt da Carla com o link dele. Leia o resumo antes de responder.",
           "pronto": "você tem, em até 5 linhas e em palavras simples, o que o mod acessa e como desligar; instalar ou não é escolha sua."
         },
         {
@@ -457,8 +457,8 @@
           "icone": "terminal"
         },
         {
-          "t": "18 mods em português: linnoff88-dev/inema-mods",
-          "href": "https://github.com/linnoff88-dev/arckhe-inema-mods",
+          "t": "18 mods em português: linnoff88-dev/arckhe-mods",
+          "href": "https://github.com/linnoff88-dev/arckhe-arckhe-mods",
           "icone": "camadas"
         },
         {

@@ -194,7 +194,7 @@
     {
       "tipo": "passos",
       "titulo": "Mods: revisar antes de instalar (opcional, más técnico)",
-      "sub": "Puedes saltarlo si solo quieres usar la app tal como está. Ejemplos listos: 18 mods en portugués, probados, en el repositorio linnoff88-dev/inema-mods de GitHub. GitHub es un sitio donde las personas guardan y comparten código; un repositorio es la carpeta de un proyecto ahí dentro.",
+      "sub": "Puedes saltarlo si solo quieres usar la app tal como está. Ejemplos listos: 18 mods en portugués, probados, en el repositorio linnoff88-dev/arckhe-mods de GitHub. GitHub es un sitio donde las personas guardan y comparten código; un repositorio es la carpeta de un proyecto ahí dentro.",
       "passos": [
         {
           "titulo": "Actualiza",
@@ -242,7 +242,7 @@
         {
           "rot": "Revisión antes de instalar",
           "icone": "escudo",
-          "conteudo": "Quiero revisar un mod antes de instalarlo: <link del mod en GitHub>\nEjemplos de mods: https://github.com/linnoff88-dev/arckhe-inema-mods\nDescárgalo en una carpeta separada y ejecuta claude plugin validate allí.\nExplícame en hasta 5 líneas, sin términos técnicos:\n- en qué momentos actúa (hooks)\n- si lee mis archivos, ejecuta comandos o usa internet\n- cómo desactivarlo después\nNo instales nada hasta que responda SÍ."
+          "conteudo": "Quiero revisar un mod antes de instalarlo: <link del mod en GitHub>\nEjemplos de mods: https://github.com/linnoff88-dev/arckhe-arckhe-mods\nDescárgalo en una carpeta separada y ejecuta claude plugin validate allí.\nExplícame en hasta 5 líneas, sin términos técnicos:\n- en qué momentos actúa (hooks)\n- si lee mis archivos, ejecuta comandos o usa internet\n- cómo desactivarlo después\nNo instales nada hasta que responda SÍ."
         },
         {
           "rot": "Si algo sale mal · pídeselo a Claude",
@@ -350,7 +350,7 @@
           "id": "e2",
           "titulo": "E2 · Un mod revisado (opcional)",
           "min": "15 min",
-          "texto": "Elige un mod de linnoff88-dev/inema-mods y pega el prompt de Carla con su enlace. Esos mods están en portugués, pero el resumen de Claude sale en español, porque se lo pides en español. Lee el resumen antes de responder.",
+          "texto": "Elige un mod de linnoff88-dev/arckhe-mods y pega el prompt de Carla con su enlace. Esos mods están en portugués, pero el resumen de Claude sale en español, porque se lo pides en español. Lee el resumen antes de responder.",
           "pronto": "tienes, en un máximo de 5 líneas y con palabras sencillas, qué puede consultar el mod y cómo desactivarlo; instalarlo o no es decisión tuya."
         },
         {
@@ -457,8 +457,8 @@
           "icone": "terminal"
         },
         {
-          "t": "18 mods en portugués: linnoff88-dev/inema-mods",
-          "href": "https://github.com/linnoff88-dev/arckhe-inema-mods",
+          "t": "18 mods en portugués: linnoff88-dev/arckhe-mods",
+          "href": "https://github.com/linnoff88-dev/arckhe-arckhe-mods",
           "icone": "camadas"
         },
         {

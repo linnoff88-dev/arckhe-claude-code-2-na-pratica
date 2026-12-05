@@ -194,7 +194,7 @@
     {
       "tipo": "passos",
       "titulo": "Mods: check before installing (optional, more technical)",
-      "sub": "You can skip this if you just want to use the app as it is. Ready-to-use examples: 18 tested mods in the linnoff88-dev/inema-mods repository on GitHub. Heads up: that repository is in Portuguese, so ask Claude to explain any mod in English. GitHub is a site where people store and share code; a repository is a project folder there.",
+      "sub": "You can skip this if you just want to use the app as it is. Ready-to-use examples: 18 tested mods in the linnoff88-dev/arckhe-mods repository on GitHub. Heads up: that repository is in Portuguese, so ask Claude to explain any mod in English. GitHub is a site where people store and share code; a repository is a project folder there.",
       "passos": [
         {
           "titulo": "Update",
@@ -242,7 +242,7 @@
         {
           "rot": "Check before installing",
           "icone": "escudo",
-          "conteudo": "I want to check a mod before installing it: <link to the mod on GitHub>\nExamples of mods: https://github.com/linnoff88-dev/arckhe-inema-mods\nDownload it to a separate folder and run claude plugin validate there.\nExplain it in up to 5 lines, without technical terms:\n- when it acts (hooks)\n- whether it reads my files, runs commands, or uses the internet\n- how to turn it off later\nDon’t install anything until I reply YES."
+          "conteudo": "I want to check a mod before installing it: <link to the mod on GitHub>\nExamples of mods: https://github.com/linnoff88-dev/arckhe-arckhe-mods\nDownload it to a separate folder and run claude plugin validate there.\nExplain it in up to 5 lines, without technical terms:\n- when it acts (hooks)\n- whether it reads my files, runs commands, or uses the internet\n- how to turn it off later\nDon’t install anything until I reply YES."
         },
         {
           "rot": "If something goes wrong · ask Claude",
@@ -350,7 +350,7 @@
           "id": "e2",
           "titulo": "E2 · One checked mod (optional)",
           "min": "15 min",
-          "texto": "Choose a mod from linnoff88-dev/inema-mods (the repository is in Portuguese; Claude’s summary will be in English) and paste Carla’s prompt with its link. Read the summary before replying.",
+          "texto": "Choose a mod from linnoff88-dev/arckhe-mods (the repository is in Portuguese; Claude’s summary will be in English) and paste Carla’s prompt with its link. Read the summary before replying.",
           "pronto": "You have, in up to 5 lines and in simple words, what the mod can access and how to turn it off; installing it or not is your choice."
         },
         {
@@ -457,8 +457,8 @@
           "icone": "terminal"
         },
         {
-          "t": "18 sample mods (repository in Portuguese): linnoff88-dev/inema-mods",
-          "href": "https://github.com/linnoff88-dev/arckhe-inema-mods",
+          "t": "18 sample mods (repository in Portuguese): linnoff88-dev/arckhe-mods",
+          "href": "https://github.com/linnoff88-dev/arckhe-arckhe-mods",
           "icone": "camadas"
         },
         {
