@@ -242,7 +242,7 @@
         {
           "rot": "Revisión antes de instalar",
           "icone": "escudo",
-          "conteudo": "Quiero revisar un mod antes de instalarlo: <link del mod en GitHub>\nEjemplos de mods: https://github.com/linnoff88-dev/arckhe-arckhe-mods\nDescárgalo en una carpeta separada y ejecuta claude plugin validate allí.\nExplícame en hasta 5 líneas, sin términos técnicos:\n- en qué momentos actúa (hooks)\n- si lee mis archivos, ejecuta comandos o usa internet\n- cómo desactivarlo después\nNo instales nada hasta que responda SÍ."
+          "conteudo": "Quiero revisar un mod antes de instalarlo: <link del mod en GitHub>\nEjemplos de mods: https://github.com/linnoff88-dev/arckhe-claude-code-2-na-pratica/ en una carpeta separada y ejecuta claude plugin validate allí.\nExplícame en hasta 5 líneas, sin términos técnicos:\n- en qué momentos actúa (hooks)\n- si lee mis archivos, ejecuta comandos o usa internet\n- cómo desactivarlo después\nNo instales nada hasta que responda SÍ."
         },
         {
           "rot": "Si algo sale mal · pídeselo a Claude",
