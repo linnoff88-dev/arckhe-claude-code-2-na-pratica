@@ -28,7 +28,7 @@ Legenda: ðŸ§  sessão com o Nei · âš™️ script/timer · ðŸ¤– `cla
 6. ðŸ¤– Revisor independente (agente novo, persona do público) → corrigir → revisar de novo; notas em `~/projetos/wifi/scripts/revisor-nota.py`.
 7. âš™️ EN/ES: `python3 ~/.claude/skills/formato-curso-v72/scripts/traduzir.py . en es` (tradutor central) → `gerar.py --lang en|es` → `validar.py --lang en|es` → conferir rótulos dos conferidores.
 8. âš™️ Publicar: commit (autor linnoff88-dev) + `gh repo create linnoff88-dev/claude-code-2-na-pratica-v72 --public --source . --push` + GitHub Pages da raiz.
-9. ðŸ§  Vídeos (explicavideo 16:9 + 9:16 e rtex 9:16) → lives4, ARCKHÉ.CCODE, metritds; portal arckhé.club (skill `atualiza-portal`).
+9. ðŸ§  Vídeos (explicavideo 16:9 + 9:16 e rtex 9:16) → lives4, ARCKHÉ.CCODE, metritds; portal ARCKHÉ.club (skill `atualiza-portal`).
 
 Conteúdo aberto e gratuito · [ARCKHÉ](https://linnoff88-dev.github.io/arckhe-ai/)
 
