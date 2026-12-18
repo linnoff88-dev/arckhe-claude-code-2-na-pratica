@@ -1,6 +1,6 @@
-# Claude Code 2.0 na prática â€” curso ARCKHÉ v7.2
+# Claude Code 2.0 na prática — curso ARCKHÉ v7.2
 
-**ðŸ‡§ðŸ‡· [Curso em português](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/) · ðŸ‡ºðŸ‡¸ [English](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/en/) · ðŸ‡ªðŸ‡¸ [Español](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/es/)**
+**🇧🇷 [Curso em português](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/) · 🇺🇸 [English](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/en/) · 🇪🇸 [Español](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica-v72/es/)**
 
 As novidades do Claude Code para quem não programa, em sete aulas curtas, abertas e gratuitas. Cada novidade é testada num trabalho real (o curso de planilhas da Carla), com prompt pronto, prática com "pronto quando" e teste comentado. O curso diz o que é prévia, beta ou só nos EUA. "Claude Code 2.0" é o apelido das versões 2.1.x.
 
@@ -34,9 +34,9 @@ Conteúdo aberto e gratuito · [ARCKHÉ](https://linnoff88-dev.github.io/arckhe-
 
 ## Mais no ARCKHÉ
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica/guia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica/guia/)
 
 ---
 
